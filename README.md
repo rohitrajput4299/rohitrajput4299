@@ -1,12 +1,10 @@
-
+# 👋 Hi, I'm Rohit Pratap Singh
 
 \<div align="center">
 
-# 👋 Hi, I'm Rohit Pratap Singh
-
 ### Full Stack Web Developer | Building Web Experiences
 
-\<p>   \<a href="[http://rohit-pratap-singh.kryotek.in/](http://rohit-pratap-singh.kryotek.in/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-6366F1?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>   \</a>   \<a href="[https://github.com/rohitrajput4299](https://github.com/rohitrajput4299)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="mailto\:lodhirohitrajput12345\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+\<a href="[http://rohit-pratap-singh.kryotek.in/](http://rohit-pratap-singh.kryotek.in/)">   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-6366F1?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/> \</a> \<a href="[https://github.com/rohitrajput4299](https://github.com/rohitrajput4299)">   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a> \<a href="mailto\:lodhirohitrajput12345\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
 
 \<img src="[https://komarev.com/ghpvc/?username=rohitrajput4299&label=PROFILE%20VIEWS&color=6366f1&style=flat-square](https://komarev.com/ghpvc/?username=rohitrajput4299\&label=PROFILE%20VIEWS\&color=6366f1\&style=flat-square)" alt="Profile Views"/>
 
@@ -20,10 +18,10 @@ I'm a passionate developer from India who enjoys building modern, responsive, an
 
 - 🔭 Currently working on **Inventory Management System**
 - 🌱 Currently learning **React.js and Full Stack Development**
-- 💻 Interested in **Frontend Development, Backend Development & Databases**
-- 🎯 Goal: Become a skilled **Full Stack Software Developer**
+- 💻 Interested in Frontend Development, Backend Development & Databases
+- 🎯 Goal: Become a skilled Full Stack Software Developer
 - 🛠️ Love solving problems and building practical projects
-- 🌐 Portfolio: [rohit-pratap-singh.kryotek.in](http://rohit-pratap-singh.kryotek.in/)
+- 🌐 Portfolio: [Visit My Website](http://rohit-pratap-singh.kryotek.in/)
 - 📫 Email: [**lodhirohitrajput12345@gmail.com**](mailto\:lodhirohitrajput12345@gmail.com)
 
 ---
@@ -33,25 +31,25 @@ I'm a passionate developer from India who enjoys building modern, responsive, an
 ### Frontend Development
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,react,figma](https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,react,figma)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,react,figma](https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,react,figma)" alt="Frontend Skills"/>
 \</p>
 
 ### Backend Development
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,django](https://skillicons.dev/icons?i=php,laravel,django)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,django](https://skillicons.dev/icons?i=php,laravel,django)" alt="Backend Skills"/>
 \</p>
 
 ### Database & Programming
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,sqlite,c](https://skillicons.dev/icons?i=mysql,sqlite,c)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,sqlite,c](https://skillicons.dev/icons?i=mysql,sqlite,c)" alt="Database and Programming"/>
 \</p>
 
 ### Tools & Platforms
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" alt="Development Tools"/>
 \</p>
 
 ---
@@ -60,9 +58,12 @@ I'm a passionate developer from India who enjoys building modern, responsive, an
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rohitrajput4299&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=rohitrajput4299\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rohitrajput4299&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=rohitrajput4299\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Languages"/>
+\<a href="[https://github.com/rohitrajput4299](https://github.com/rohitrajput4299)">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rohitrajput4299&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=rohitrajput4299\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics"/>
+\</a>
+\<a href="[https://github.com/rohitrajput4299](https://github.com/rohitrajput4299)">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rohitrajput4299&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=rohitrajput4299\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Languages"/>
+\</a>
 
 \</div>
 
@@ -100,18 +101,22 @@ I'm a passionate developer from India who enjoys building modern, responsive, an
 
 ## 💻 Featured Projects
 
-Here are some projects I've worked on:
-
 | Project                        | Description                                      | Technology            |
 | ------------------------------ | ------------------------------------------------ | --------------------- |
-| 📦 Inventory Management System | Inventory tracking, stock management and billing | PHP, MySQL            |
+| 📦 Inventory Management System | Stock tracking, inventory management and billing | PHP, MySQL            |
 | 🛍️ Myntra Clone               | E-commerce frontend interface                    | React.js              |
 | ✅ Todo Application             | Task management application                      | React.js              |
-| 🌐 Travel Website              | Travel website with dynamic functionality        | Django                |
+| 🌐 Travel Website              | Dynamic travel website                           | Django                |
 | 🎮 Snake & Ladder              | Interactive browser-based board game             | HTML, CSS, JavaScript |
 | 💬 Social Media Project        | Social media application                         | React.js              |
 
-🔗 **Explore my projects:** [GitHub Repositories](https://github.com/rohitrajput4299?tab=repositories)
+\<div align="center">
+
+\<a href="[https://github.com/rohitrajput4299?tab=repositories](https://github.com/rohitrajput4299?tab=repositories)">
+&#x20; \<img src="[https://img.shields.io/badge/Explore%20All%20Projects-6366F1?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Projects-6366F1?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore Projects"/>
+\</a>
+
+\</div>
 
 ---
 
@@ -135,7 +140,7 @@ Here are some projects I've worked on:
 
 \<div align="center">
 
-### 💡 "Code. Learn. Build. Repeat."
+### 💡 Code. Learn. Build. Repeat.
 
 ⭐ Thanks for visiting my GitHub profile!
 
