@@ -1,31 +1,149 @@
-<h1 align="center">Hi 👋, I'm Rohit Pratap singh</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+# 👋 Hi, I'm Rohit Pratap Singh
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rohitrajput4299&label=Profile%20views&color=0e75b6&style=flat" alt="rohitrajput4299" /> </p>
+### 💻 Full Stack Web Developer | PHP • Laravel • React • MySQL
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rohitrajput4299" alt="rohitrajput4299" /></a> </p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer;Building+Modern+Web+Applications;Passionate+About+Learning+New+Technologies;Turning+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Web+Developer;Building+Modern+Web+Applications;Passionate+About+Learning+New+Technologies;Turning+Ideas+Into+Reality)" alt="Typing SVG" /> \</p>
 
-- 🔭 I’m currently working on **Inventory Management System**
+\<p align="center">   \<a href="[http://rohit-pratap-singh.kryotek.in/](http://rohit-pratap-singh.kryotek.in/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="mailto\:lodhirohitrajput12345\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/rohitrajput4299](https://github.com/rohitrajput4299)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge\&logo=github)" />   \</a> \</p>
 
-- 🌱 I’m currently learning **React**
+---
 
-- 👨‍💻 All of my projects are available at [http://rohit-pratap-singh.kryotek.in/](http://rohit-pratap-singh.kryotek.in/)
+## 🚀 About Me
 
-- 💬 Ask me about **Full Stack Dev**
+- 🔭 Currently working on **Inventory Management System**
+- 🌱 Currently learning **React.js and Laravel**
+- 💻 Interested in **Full Stack Web Development**
+- 🛠️ Building practical and user-friendly web applications
+- 🎯 Goal: Become a skilled Full Stack Software Developer
+- 📍 Based in India
+- 💬 Ask me about **PHP, JavaScript, MySQL and Web Development**
+- 📫 Reach me at: [**lodhirohitrajput12345@gmail.com**](mailto\:lodhirohitrajput12345@gmail.com)
 
-- 📫 How to reach me **lodhirohitrajput12345@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/rohit rajput" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rohit rajput" height="30" width="40" /></a>
-<a href="https://instagram.com/rohitrajput4299" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rohitrajput4299" height="30" width="40" /></a>
-</p>
+## 🧑‍💻 Tech Stack & Tools
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### Frontend Development
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rohitrajput4299&show_icons=true&locale=en&layout=compact" alt="rohitrajput4299" /></p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap,react,tailwind](https://skillicons.dev/icons?i=html,css,js,bootstrap,react,tailwind)" />
+\</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rohitrajput4299&show_icons=true&locale=en" alt="rohitrajput4299" /></p>
+### Backend Development
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rohitrajput4299&" alt="rohitrajput4299" /></p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,django](https://skillicons.dev/icons?i=php,laravel,django)" />
+\</p>
+
+### Database & Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,git,github,figma,vscode](https://skillicons.dev/icons?i=mysql,git,github,figma,vscode)" />
+\</p>
+
+---
+
+## 🌟 Featured Projects
+
+| Project                     | Description                                   | Technologies          |
+| --------------------------- | --------------------------------------------- | --------------------- |
+| Inventory Management System | Stock management, expiry tracking and billing | PHP, MySQL, Bootstrap |
+| Todo Application            | Task management application                   | React.js              |
+| Myntra Clone                | E-commerce frontend clone                     | React.js              |
+| Travelling Website          | Travel website with backend functionality     | Django                |
+| Snake & Ladder Game         | Interactive multiplayer board game            | HTML, CSS, JavaScript |
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/rohitrajput4299?tab=repositories](https://github.com/rohitrajput4299?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore-All%20Repositories-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore-All%20Repositories-blue?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
+
+---
+
+## 📊 GitHub Analytics
+
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="./assets/overview\.dark.svg">
+&#x20; \<img src="./assets/overview\.light.svg" width="100%" alt="GitHub Overview Statistics">
+\</picture>
+
+\<p align="center">
+&#x20; \<picture>
+&#x20;   \<source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg">
+&#x20;   \<img src="./assets/languages.light.svg" width="100%" alt="GitHub Languages Statistics">
+&#x20; \</picture>
+\</p>
+
+---
+
+## 📈 Contribution Activity Graph
+
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="./assets/momentum.dark.svg">
+&#x20; \<img src="./assets/momentum.light.svg" width="100%" alt="GitHub Contribution Activity">
+\</picture>
+
+---
+
+## 🔥 Contribution Streak & Calendar
+
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg">
+&#x20; \<img src="./assets/contributions.light.svg" width="100%" alt="GitHub Contribution Streak">
+\</picture>
+
+---
+
+## 📅 Contribution History
+
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="./assets/lifetime.dark.svg">
+&#x20; \<img src="./assets/lifetime.light.svg" width="100%" alt="GitHub Lifetime Contribution History">
+\</picture>
+
+---
+
+## 💻 Commit Activity Graph
+
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="./assets/cadence.dark.svg">
+&#x20; \<img src="./assets/cadence.light.svg" width="100%" alt="GitHub Commit Activity by Day and Hour">
+\</picture>
+
+---
+
+## 🏆 Most Active Repositories
+
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="./assets/repositories.dark.svg">
+&#x20; \<img src="./assets/repositories.light.svg" width="100%" alt="Most Active GitHub Repositories">
+\</picture>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">
+&#x20; \<a href="mailto\:lodhirohitrajput12345\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://instagram.com/rohitrajput4299](https://instagram.com/rohitrajput4299)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/rohitrajput4299](https://github.com/rohitrajput4299)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=rohitrajput4299&label=Profile%20Views&color=0e75b6&style=flat-square](https://komarev.com/ghpvc/?username=rohitrajput4299\&label=Profile%20Views\&color=0e75b6\&style=flat-square)" alt="Profile Views" />
+\</p>
+
+\<h3 align="center">✨ Thanks for visiting my profile! ✨\</h3>
+
+\<p align="center">
+&#x20; \<i>Keep Learning • Keep Building • Keep Growing\</i>
+\</p>
